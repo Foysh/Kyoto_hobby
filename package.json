@@ -1,0 +1,14 @@
+{
+  "name": "kyoto-hobby",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Сайт «Киото Хобби»: статика + API приёма заявок (без внешних зависимостей)",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "start": "node server/server.js",
+    "start:env": "node --env-file=.env server/server.js",
+    "test": "node --test test/server.test.js"
+  },
+  "optionalDependencies": { "nodemailer": "^6.9.0" }
+}
